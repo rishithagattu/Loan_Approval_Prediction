@@ -1,0 +1,9 @@
+.venv/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env*
+.streamlit/secrets.toml
+loans.zip
+AGENTS.md
